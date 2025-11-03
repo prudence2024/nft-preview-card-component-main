@@ -14,6 +14,7 @@ body{
     justify-content: center;
     align-items: center;
     height:100vh;
+    flex-direction: column;
 }
 :root{
 
@@ -184,10 +185,14 @@ hr{
 h1,
 .span3 {
   transition: color 0.3s ease-in-out;
+} 
+.attribution { 
+    padding-top: 1rem;
+    font-size: 11px;
+    text-align: center; }
+.attribution a {
+     color: var(--Cyan-400);
+     font-weight: var(--fw-300);
+     text-decoration: none;
 }
-
-  <
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+ 
